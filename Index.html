@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./Styles.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+        <!-- Header -->
+        <h1 id="app-title">Quiz</h1>
+
+        <!-- Question Screen -->
+        <div id="quiz-screen">
+            <div id="question-text" class="question-text">
+                Loading question...
+            </div>
+            <div id="options-list" class="options-list">
+                <!-- Javascript will populate options -->
+            </div>
+            <div class="controls">
+                <span id="progress">Question 0/0</span>
+                <button id="next-btn" class="btn">Next</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="hidden">
+            <h2>Quiz Completed!</h2>
+            <div class="score-display">
+                <span id="score">0</span>/<span id="total-questions">0</span>
+            </div>
+            <p class="result-msg">Can you beat your score?</p>
+            <button id="restart-btn" class="btn">Play Again</button>
+
+            <div class="share-container">
+                <p>Share your score:</p>
+                <div class="share-buttons">
+                    <button id="share-twitter" class="share-btn twitter">Twitter</button>
+                    <button id="share-whatsapp" class="share-btn whatsapp">WhatsApp</button>
+                    <button id="copy-score" class="share-btn copy">Copy Score</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./Sandbox.js"></script>
+</body>
+
+</html>
